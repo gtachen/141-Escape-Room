@@ -1,0 +1,16 @@
+General Functionality
+-Keep a running score.
+-Quit the game.
+
+Player Actions That Update the Score
+-Move the player one space. 
+-Spring a trap. 
+-Jump over a space. 
+-Pick up a prize.
+-Replay.
+-Deduct point(s) if the user enters an invalid command.
+
+Player Actions That Do Not Update the Score
+-Show a help message with all the valid commands.
+
+CHOOSE 7/9
