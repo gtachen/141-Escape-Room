@@ -85,7 +85,7 @@ public class EscapeRoom
           !input.equals("jump") && !input.equals("jr") && !input.equals("jumpleft") && !input.equals("jl") &&
           !input.equals("jumpup") && !input.equals("ju") && !input.equals("jumpdown") && !input.equals("jd") &&
           !input.equals("pickup") && !input.equals("p") && !input.equals("quit") && !input.equals("q") &&
-          !input.equals("replay"))
+          !input.equals("replay") && !input.equals("help") && !input.equals("?"))
       {
         System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
       }
