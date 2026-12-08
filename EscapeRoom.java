@@ -79,6 +79,17 @@ public class EscapeRoom
         }
         System.out.println(" ");
       }
+
+      if (!input.equals("right") && !input.equals("left") && !input.equals("up") && !input.equals("down") &&
+          !input.equals("r") && !input.equals("l") && !input.equals("u") && !input.equals("d") &&
+          !input.equals("jump") && !input.equals("jr") && !input.equals("jumpleft") && !input.equals("jl") &&
+          !input.equals("jumpup") && !input.equals("ju") && !input.equals("jumpdown") && !input.equals("jd") &&
+          !input.equals("pickup") && !input.equals("p") && !input.equals("quit") && !input.equals("q") &&
+          !input.equals("replay"))
+      {
+        System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
+      }
+
       if (input.equals("right") || input.equals("r"))
       {
         px += m;
