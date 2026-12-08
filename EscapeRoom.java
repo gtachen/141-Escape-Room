@@ -68,7 +68,47 @@ public class EscapeRoom
       /* TODO: get all the commands working */
 	  /* Your code here */
     
-      
+      String input = in.nextLine();
+      if (input.equals("right") || input.equals("r"))
+      {
+        px += m;
+      }
+      else if (input.equals("left") || input.equals("l"))
+      {
+        px -= m;
+      }
+      else if (input.equals("up") || input.equals("u"))
+      {
+        py -= m;
+      }
+      else if (input.equals("down") || input.equals("d"))
+      {
+        py += m;
+      }
+      else if (input.equals("jump") || input.equals("jr"))
+      {
+        px += 2 * m;
+      }
+      else if (input.equals("jumpleft") || input.equals("jl"))
+      {
+        px -= 2 * m;
+      }
+      else if (input.equals("jumpup") || input.equals("ju"))
+      {
+        py -= 2 * m;
+      }
+      else if (input.equals("jumpdown") || input.equals("jd"))
+      {
+        py += 2 * m;
+      }
+      int penalty = 0;
+      penalty += game.movePlayer(px, py);
+      System.out.println("penalty=" + penalty);
+      if (input.equals("q")) {
+        play = false;
+      }
+      px = 0;
+      py = 0;
     }
 
   
