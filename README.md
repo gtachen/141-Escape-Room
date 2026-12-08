@@ -1,6 +1,6 @@
 # 141-Escape-Room
 141 Escape Room
- Requirements:
+ Requirements (from PLTW scoring guidelines):
 
 - Provide player actions that update the score and manipulate a player using user input.
 - Provide a player with a list of valid commands.
