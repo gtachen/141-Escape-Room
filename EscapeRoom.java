@@ -55,6 +55,7 @@ public class EscapeRoom
     int py = 0; 
     
     int score = 0;
+    int penalty = 0;
 
     Scanner in = new Scanner(System.in);
     String[] validCommands = { "right", "left", "up", "down", "r", "l", "u", "d",
@@ -69,6 +70,15 @@ public class EscapeRoom
 	  /* Your code here */
     
       String input = in.nextLine();
+      if (input.equals("help") || input.equals("?"))
+      {
+        System.out.println("Valid commands are: ");
+        for (String command : validCommands)
+        {
+          System.out.print(command + " ");
+        }
+        System.out.println(" ");
+      }
       if (input.equals("right") || input.equals("r"))
       {
         px += m;
@@ -101,10 +111,9 @@ public class EscapeRoom
       {
         py += 2 * m;
       }
-      int penalty = 0;
       penalty += game.movePlayer(px, py);
       System.out.println("penalty=" + penalty);
-      if (input.equals("q")) {
+      if (input.equals("q") || input.equals("quit")) {
         play = false;
       }
       px = 0;
@@ -114,7 +123,7 @@ public class EscapeRoom
   
 
     score += game.endGame();
-
+    in.close();
     System.out.println("score=" + score);
     System.out.println("steps=" + game.getSteps());
   }
