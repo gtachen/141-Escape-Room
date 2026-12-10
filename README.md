@@ -3,9 +3,10 @@
  Requirements (from PLTW scoring guidelines):
 
 - Provide player actions that update the score and manipulate a player using user input.
-        1. Basic Movement: Move 1 space (up, down, left, right) & increment score after each move.
   
-        2.  Jump Movement: Jump over a space (jump up, jump down, etc.).
+        1. Basic Movement: Move 1 space (up, down, left, right) & increment score after each move. - Done - Aedan
+  
+        2.  Jump Movement: Jump over a space (jump up, jump down, etc.). - Done - Aedan
   
         3.  Pick Up Prize: Handle pickup and increment score.
   
@@ -13,9 +14,9 @@
   
         5.  Replay & Quit: replay displays score & step count before resetting; quit ends the game loop.
   
-        6.   Help Menu: Display all valid commands without changing the score.
+        6.   Help Menu: Display all valid commands without changing the score. - Done - Aedan
   
-        7.  Invalid Input: Deduct points when an unrecognized command is entered.
+        7.  Invalid Input: Deduct points when an unrecognized command is entered. - Done - Aedan
   
         8. Java Constructs: Use .equals() for Strings, if / else if / else branches, a compound Boolean expression, and ++.
   
