@@ -122,6 +122,14 @@ public class EscapeRoom
       {
         py += 2 * m;
       }
+	  else if (input.equals("pickup") || input.equals("p"))
+      {
+        score += game.pickupPrize();
+      }
+      if (game.isTrap(px, py))
+      {
+        score += game.springTrap(px, py);
+      }
       penalty += game.movePlayer(px, py);
       System.out.println("penalty=" + penalty);
       if (input.equals("q") || input.equals("quit")) {
