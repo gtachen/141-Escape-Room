@@ -8,9 +8,9 @@
   
         2.  Jump Movement: Jump over a space (jump up, jump down, etc.). - Done - Aedan
   
-        3.  Pick Up Prize: Handle pickup and increment score.
+        3.  Pick Up Prize: Handle pickup and increment score. - Done - Bhargava
   
-        4.  Spring a Trap: Check isTrap / springTrap and update score.
+        4.  Spring a Trap: Check isTrap / springTrap and update score. - Done - Bhargava
   
         5.  Replay & Quit: replay displays score & step count before resetting; quit ends the game loop.
   
@@ -18,7 +18,7 @@
   
         7.  Invalid Input: Deduct points when an unrecognized command is entered. - Done - Aedan
   
-        8. Java Constructs: Use .equals() for Strings, if / else if / else branches, a compound Boolean expression, and ++.
+        8. Java Constructs: Use .equals() for Strings, if / else if / else branches, a compound Boolean expression, and ++. - Done - Both
   
         9.  Clean Code: Call static & non-static GameGUI methods, include clear comments, and avoid runtime errors.
   
@@ -27,9 +27,9 @@
 - Add player actions that enhances the gameplay.
 - Include comments.
 - Show console output.
-- Make calls to static and non-static methods.
-- Make calls to methods that return values.
+- Make calls to static and non-static methods. 
+- Make calls to methods that return values. - Done
 - Use the .equals String method. - Done
 - Use if/else/else if clauses. - Done
-- Use a compound Boolean expression.
+- Use a compound Boolean expression. - Done
 - Use the increment operator.
