@@ -68,7 +68,8 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-    
+      int incrx = 0;
+      int incry = 0;
       String input = in.nextLine();
       if (input.equals("help") || input.equals("?"))
       {
@@ -93,36 +94,47 @@ public class EscapeRoom
       if (input.equals("right") || input.equals("r"))
       {
         px += m;
+        incrx += m;
       }
       else if (input.equals("left") || input.equals("l"))
       {
         px -= m;
+        incrx -= m;
       }
       else if (input.equals("up") || input.equals("u"))
       {
         py -= m;
+        incry -= m;
       }
       else if (input.equals("down") || input.equals("d"))
       {
         py += m;
+        incry += m;
       }
       else if (input.equals("jump") || input.equals("jr"))
       {
         px += 2 * m;
+        incrx += 2*m;
       }
       else if (input.equals("jumpleft") || input.equals("jl"))
       {
         px -= 2 * m;
+        incrx -= 2*m;
+
       }
       else if (input.equals("jumpup") || input.equals("ju"))
       {
         py -= 2 * m;
+        incry -= 2 * m;
+
       }
       else if (input.equals("jumpdown") || input.equals("jd"))
       {
         py += 2 * m;
+        py += 2 * m;
+
       }
-	  else if (input.equals("pickup") || input.equals("p"))
+	    else if (input.equals("pickup") || input.equals("p"))
       {
         score += game.pickupPrize();
       }
@@ -130,7 +142,7 @@ public class EscapeRoom
       {
         score += game.springTrap(px, py);
       }
-      penalty += game.movePlayer(px, py);
+      score += game.movePlayer(incrx, incry);
       System.out.println("penalty=" + penalty);
       if (input.equals("q") || input.equals("quit")) {
         play = false;
