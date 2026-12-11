@@ -132,12 +132,14 @@ public class EscapeRoom
       {
         py += 2 * m;
         py += 2 * m;
-
+//Makes user able to pick up prizes by typing "pickup" or "p" into the terminal - Done by Bhargava
       }
 	    else if (input.equals("pickup") || input.equals("p"))
       {
         score += game.pickupPrize();
       }
+		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
+     //Then it makes the accurate score change with the springTrap method - Done by Bhargava
       if (game.isTrap(px, py))
       {
         score += game.springTrap(px, py);
