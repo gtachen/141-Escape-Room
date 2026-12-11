@@ -68,22 +68,19 @@ public class EscapeRoom
     {
       /* TODO: get all the commands working */
 	  /* Your code here */
-      int incrx = 0;
+      int incrx = 0; // Counts where the player should move
       int incry = 0;
-      String input = in.nextLine();
-      if (input.equals("help") || input.equals("?"))
+      String input = in.nextLine(); // Takes User input
+      if (input.equals("help") || input.equals("?")) // If the user inputs help or ?, display all valid commands
       {
-        System.out.println("Valid commands are: ");
-        for (String command : validCommands)
-        {
-          System.out.print(command + " ");
-        }
+        System.out.println("Valid commands are: "); 
+        System.out.println("right left up down r l u d jump jr jumpleft jl jumpup ju jumpdown jd pickup p quit q replay help ?"); // all valid commands
         System.out.println(" ");
       }
 
-      if (!input.equals("right") && !input.equals("left") && !input.equals("up") && !input.equals("down") &&
-          !input.equals("r") && !input.equals("l") && !input.equals("u") && !input.equals("d") &&
-          !input.equals("jump") && !input.equals("jr") && !input.equals("jumpleft") && !input.equals("jl") &&
+      if (!input.equals("right") && !input.equals("left") && !input.equals("up") && !input.equals("down") &&  // Checks if the user's input not equal to any of the valid commands
+          !input.equals("r") && !input.equals("l") && !input.equals("u") && !input.equals("d") && 
+          !input.equals("jump") && !input.equals("jr") && !input.equals("jumpleft") && !input.equals("jl") && // checks each command to ensure that the user's command is not equal to any of them.
           !input.equals("jumpup") && !input.equals("ju") && !input.equals("jumpdown") && !input.equals("jd") &&
           !input.equals("pickup") && !input.equals("p") && !input.equals("quit") && !input.equals("q") &&
           !input.equals("replay") && !input.equals("help") && !input.equals("?"))
@@ -91,44 +88,44 @@ public class EscapeRoom
         System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
       }
 
-      if (input.equals("right") || input.equals("r"))
+      if (input.equals("right") || input.equals("r")) // checks if user input is a directional input
       {
-        px += m;
-        incrx += m;
+        px += m; // Store the coordinate changed when the player moves
+        incrx += m; // Store the amount the player needs to move based on their input
       }
-      else if (input.equals("left") || input.equals("l"))
+      else if (input.equals("left") || input.equals("l"))// checks if user input is a directional input
       {
         px -= m;
         incrx -= m;
       }
-      else if (input.equals("up") || input.equals("u"))
+      else if (input.equals("up") || input.equals("u"))// checks if user input is a directional input
       {
         py -= m;
         incry -= m;
       }
-      else if (input.equals("down") || input.equals("d"))
+      else if (input.equals("down") || input.equals("d"))// checks if user input is a directional input
       {
         py += m;
         incry += m;
       }
-      else if (input.equals("jump") || input.equals("jr"))
+      else if (input.equals("jump") || input.equals("jr"))// checks if user input is a directional input
       {
         px += 2 * m;
         incrx += 2*m;
       }
-      else if (input.equals("jumpleft") || input.equals("jl"))
+      else if (input.equals("jumpleft") || input.equals("jl"))// checks if user input is a directional input
       {
         px -= 2 * m;
         incrx -= 2*m;
 
       }
-      else if (input.equals("jumpup") || input.equals("ju"))
+      else if (input.equals("jumpup") || input.equals("ju"))// checks if user input is a directional input
       {
         py -= 2 * m;
         incry -= 2 * m;
 
       }
-      else if (input.equals("jumpdown") || input.equals("jd"))
+      else if (input.equals("jumpdown") || input.equals("jd"))// checks if user input is a directional input
       {
         py += 2 * m;
         py += 2 * m;
@@ -144,13 +141,15 @@ public class EscapeRoom
       {
         score += game.springTrap(px, py);
       }
-      score += game.movePlayer(incrx, incry);
-      System.out.println("penalty=" + penalty);
-      if (input.equals("q") || input.equals("quit")) {
+
+      score += game.movePlayer(incrx, incry); // Function to actually move the player. It returns a negative penalty value if any , so we add the penalty to the score
+
+      if (input.equals("q") || input.equals("quit")) { // If the user enters the quit command, the while loop stops running, ending the game.
         play = false;
       }
-      px = 0;
-      py = 0;
+
+
+
     }
 
   
