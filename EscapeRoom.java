@@ -148,6 +148,9 @@ public class EscapeRoom
         play = false;
       }
 
+      if (input.equals("replay")) {
+        score += game.replay();
+      }
 
 
     }
