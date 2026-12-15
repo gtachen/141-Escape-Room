@@ -133,8 +133,10 @@ public class EscapeRoom
         score += game.replay();
       }
 
-      else {
+      else //The command is invalid because it doesnt match any of the inputs covered by the if and else if statements 
+	  {
         System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
+		  score --; //Applies penalty for an invalid command
       }
 		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
      //Then it makes the accurate score change with the springTrap method - Done by Bhargava
