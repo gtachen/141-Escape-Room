@@ -118,7 +118,7 @@ public class EscapeRoom
       else if (input.equals("jumpdown") || input.equals("jd"))// checks if user input is a directional input
       {
         py += 2 * m;
-        py += 2 * m;
+        incry += 2 * m;
 //Makes user able to pick up prizes by typing "pickup" or "p" into the terminal - Done by Bhargava
       }
 	    else if (input.equals("pickup") || input.equals("p"))
