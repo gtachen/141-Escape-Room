@@ -78,17 +78,7 @@ public class EscapeRoom
         System.out.println(" ");
       }
 
-      if (!input.equals("right") && !input.equals("left") && !input.equals("up") && !input.equals("down") &&  // Checks if the user's input not equal to any of the valid commands
-          !input.equals("r") && !input.equals("l") && !input.equals("u") && !input.equals("d") && 
-          !input.equals("jump") && !input.equals("jr") && !input.equals("jumpleft") && !input.equals("jl") && // checks each command to ensure that the user's command is not equal to any of them.
-          !input.equals("jumpup") && !input.equals("ju") && !input.equals("jumpdown") && !input.equals("jd") &&
-          !input.equals("pickup") && !input.equals("p") && !input.equals("quit") && !input.equals("q") &&
-          !input.equals("replay") && !input.equals("help") && !input.equals("?"))
-      {
-        System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
-      }
-
-      if (input.equals("right") || input.equals("r")) // checks if user input is a directional input
+      else if (input.equals("right") || input.equals("r")) // checks if user input is a directional input
       {
         px += m; // Store the coordinate changed when the player moves
         incrx += m; // Store the amount the player needs to move based on their input
@@ -135,22 +125,25 @@ public class EscapeRoom
       {
         score += game.pickupPrize();
       }
-		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
-     //Then it makes the accurate score change with the springTrap method - Done by Bhargava
-      if (game.isTrap(px, py))
-      {
-        score += game.springTrap(px, py);
-      }
-
-      score += game.movePlayer(incrx, incry); // Function to actually move the player. It returns a negative penalty value if any , so we add the penalty to the score
-
-      if (input.equals("q") || input.equals("quit")) { // If the user enters the quit command, the while loop stops running, ending the game.
+      else if (input.equals("q") || input.equals("quit")) { // If the user enters the quit command, the while loop stops running, ending the game.
         play = false;
       }
 
-      if (input.equals("replay")) {
+      else if (input.equals("replay")) {
         score += game.replay();
       }
+
+      else {
+        System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
+      }
+		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
+     //Then it makes the accurate score change with the springTrap method - Done by Bhargava
+      if (game.isTrap(incrx, incry))
+      {
+        score += game.springTrap(incrx, incry);
+      }
+      
+      score += game.movePlayer(incrx, incry); // Function to actually move the player. It returns a negative penalty value if any , so we add the penalty to the score
 
 
     }
