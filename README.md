@@ -20,16 +20,15 @@
   
         8. Java Constructs: Use .equals() for Strings, if / else if / else branches, a compound Boolean expression, and ++. - Done - Both
   
-        9.  Clean Code: Call static & non-static GameGUI methods, include clear comments, and avoid runtime errors.
+        9.  Clean Code: Call static & non-static GameGUI methods, include clear comments, and avoid runtime errors. - Done - Both
   
 - Provide a player with a list of valid commands. - Done - Aedan
-- Provide a player with general gameplay functions.
-- Add player actions that enhances the gameplay.
-- Include comments.
-- Show console output.
-- Make calls to static and non-static methods. 
-- Make calls to methods that return values. - Done
-- Use the .equals String method. - Done
-- Use if/else/else if clauses. - Done
-- Use a compound Boolean expression. - Done
-- Use the increment operator.
+- Add player actions that enhances the gameplay. - Done - Both
+- Include comments. - Done - Both
+- Show console output. - Done
+- Make calls to static and non-static methods. - Done - Both
+- Make calls to methods that return values. - Done - Both
+- Use the .equals String method. - Done - Both
+- Use if/else/else if clauses. - Done - Both
+- Use a compound Boolean expression. - Done - Both
+- Use the increment operator. - Done - Both
