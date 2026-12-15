@@ -70,7 +70,7 @@ public class EscapeRoom
 	  /* Your code here */
       int incrx = 0; // Counts where the player should move
       int incry = 0;
-      String input = UserInpuit.getLine(); // Takes User input
+      String input = UserInput.getLine(); // Takes User input
       if (input.equals("help") || input.equals("?")) // If the user inputs help or ?, display all valid commands
       {
         System.out.println("Valid commands are: "); 
@@ -130,13 +130,13 @@ public class EscapeRoom
       }
 
       else if (input.equals("replay")) {
+        System.out.println("score=" + score);
+        System.out.println("steps=" + game.getSteps());
         score += game.replay();
       }
 
-      else //The command is invalid because it doesnt match any of the inputs covered by the if and else if statements 
-	  {
+      else {
         System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
-		  score --; //Applies penalty for an invalid command
       }
 		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
      //Then it makes the accurate score change with the springTrap method - Done by Bhargava
@@ -159,5 +159,3 @@ public class EscapeRoom
     System.out.println("steps=" + game.getSteps());
   }
 }
-
-        
