@@ -142,10 +142,11 @@ public class EscapeRoom
       {
         score += game.springTrap(incrx, incry);
       }
-      
-      score += game.movePlayer(incrx, incry); // Function to actually move the player. It returns a negative penalty value if any , so we add the penalty to the score
-
-
+      if (incrx !=0 || incry !=0){
+        int holder = game.movePlayer(incrx,incry);
+        if (holder==0) score++;
+        else score+=holder;
+      }
     }
 
   
