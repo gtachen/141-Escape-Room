@@ -137,6 +137,7 @@ public class EscapeRoom
 
       else {
         System.out.println(input + " is not a valid command. Type help or ? for a list of valid commands.");
+        score --;
       }
 		//Every square you move it checks whether that it has a trap or not using the isTrap method. 
      //Then it makes the accurate score change with the springTrap method - Done by Bhargava
