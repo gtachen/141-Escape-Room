@@ -12,7 +12,7 @@
   
         4.  Spring a Trap: Check isTrap / springTrap and update score. - Done - Bhargava
   
-        5.  Replay & Quit: replay displays score & step count before resetting; quit ends the game loop.
+        5.  Replay & Quit: replay displays score & step count before resetting; quit ends the game loop. - Done - Bhargava
   
         6.   Help Menu: Display all valid commands without changing the score. - Done - Aedan
   
