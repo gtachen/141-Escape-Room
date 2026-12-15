@@ -70,7 +70,7 @@ public class EscapeRoom
 	  /* Your code here */
       int incrx = 0; // Counts where the player should move
       int incry = 0;
-      String input = in.nextLine(); // Takes User input
+      String input = UserInpuit.getLine(); // Takes User input
       if (input.equals("help") || input.equals("?")) // If the user inputs help or ?, display all valid commands
       {
         System.out.println("Valid commands are: "); 
