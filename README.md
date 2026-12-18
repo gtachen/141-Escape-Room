@@ -32,3 +32,4 @@
 - Use if/else/else if clauses. - Done - Both
 - Use a compound Boolean expression. - Done - Both
 - Use the increment operator. - Done - Both
+<img width="1642" height="841" alt="image" src="https://github.com/user-attachments/assets/a3079a9f-3553-45a7-a9aa-fc6b66500b7f" />
